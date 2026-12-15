@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-07T20:49:32Z",
+  "ran_at": "2026-12-15T03:43:37Z",
   "days_back": 14,
-  "fetched": 4,
-  "new": 4,
+  "fetched": 9,
+  "new": 5,
   "drafted": 0,
-  "failed": 12,
+  "failed": 17,
   "blocked": "",
   "awaiting_review": 9,
   "published": 24
